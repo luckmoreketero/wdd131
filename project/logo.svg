@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Cape Town Stake League logo">
+  <defs>
+    <path id="text-arc" d="M34.2 138 A76 76 0 1 1 165.8 138"/>
+  </defs>
+  <circle cx="100" cy="100" r="98" fill="#0f3d1e"/>
+  <circle cx="100" cy="100" r="93" fill="none" stroke="#f2b705" stroke-width="3"/>
+  <text font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#f2b705">
+    <textPath href="#text-arc" textLength="300" lengthAdjust="spacing">CAPE TOWN STAKE LEAGUE</textPath>
+  </text>
+  <circle cx="100" cy="100" r="58" fill="#ffffff" stroke="#f2b705" stroke-width="3"/>
+  <g transform="translate(100 100) scale(1.5) translate(-32 -32)">
+    <circle cx="32" cy="32" r="30" fill="#ffffff" stroke="#0f3d1e" stroke-width="4"/>
+    <polygon points="32,18 44,27 40,41 24,41 20,27" fill="#0f3d1e"/>
+    <path d="M32 18V8M44 27l10-4M40 41l7 9M24 41l-7 9M20 27L10 23" stroke="#0f3d1e" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <circle cx="84" cy="176" r="3.5" fill="#f2b705"/>
+  <circle cx="100" cy="179" r="3.5" fill="#f2b705"/>
+  <circle cx="116" cy="176" r="3.5" fill="#f2b705"/>
+</svg>
