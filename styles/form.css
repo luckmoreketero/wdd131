@@ -52,3 +52,17 @@ input[type="submit"] {
 }
 
 .confirmation { text-align: center; }
+@media (min-width: 640px) {
+    main {
+        margin: 2rem auto;
+        padding: 2rem;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .stars label {
+        margin-right: 1rem;
+    }
+}
