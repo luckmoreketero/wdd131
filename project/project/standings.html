@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cape Town Stake League | Standings</title>
+  <meta name="description" content="The current league table for the Cape Town Stake football league, sortable by any column.">
+  <meta name="author" content="Luckmore Ketero">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script src="scripts/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="brand">
+      <img src="images/logo.svg" alt="" width="72" height="72">
+      <p class="brand-name">Cape Town Stake League</p>
+    </div>
+    <nav aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="fixtures.html">Fixtures</a></li>
+        <li><a href="standings.html" aria-current="page">Standings</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1>League standings</h1>
+    <p>A win earns 3 points and a draw earns 1. Select a column heading to sort the table. Your sorting choice is remembered on this device.</p>
+
+    <div class="table-wrap">
+      <table id="standings-table">
+        <caption>League table after <span id="rounds-played">0</span> matches played</caption>
+        <thead>
+          <tr>
+            <th scope="col">Pos</th>
+            <th scope="col" data-key="team" aria-sort="none"><button type="button" data-sort="team">Team</button></th>
+            <th scope="col" data-key="played" aria-sort="none"><button type="button" data-sort="played" title="Played">P</button></th>
+            <th scope="col" data-key="won" aria-sort="none"><button type="button" data-sort="won" title="Won">W</button></th>
+            <th scope="col" data-key="drawn" aria-sort="none"><button type="button" data-sort="drawn" title="Drawn">D</button></th>
+            <th scope="col" data-key="lost" aria-sort="none"><button type="button" data-sort="lost" title="Lost">L</button></th>
+            <th scope="col" data-key="gf" aria-sort="none"><button type="button" data-sort="gf" title="Goals for">GF</button></th>
+            <th scope="col" data-key="ga" aria-sort="none"><button type="button" data-sort="ga" title="Goals against">GA</button></th>
+            <th scope="col" data-key="gd" aria-sort="none"><button type="button" data-sort="gd" title="Goal difference">GD</button></th>
+            <th scope="col" data-key="points" aria-sort="none"><button type="button" data-sort="points" title="Points">Pts</button></th>
+          </tr>
+        </thead>
+        <tbody id="standings-body"></tbody>
+      </table>
+    </div>
+    <p class="summary">P = played, W = won, D = drawn, L = lost, GF = goals for, GA = goals against, GD = goal difference, Pts = points.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Cape Town Stake League | Luckmore Ketero</p>
+    <p><a href="reference.html">Reference</a></p>
+  </footer>
+</body>
+</html>

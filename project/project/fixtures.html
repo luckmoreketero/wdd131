@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cape Town Stake League | Fixtures</title>
+  <meta name="description" content="Full fixture list for the Cape Town Stake football league with filters by team and status.">
+  <meta name="author" content="Luckmore Ketero">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script src="scripts/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="brand">
+      <img src="images/logo.svg" alt="" width="72" height="72">
+      <p class="brand-name">Cape Town Stake League</p>
+    </div>
+    <nav aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="fixtures.html" aria-current="page">Fixtures</a></li>
+        <li><a href="standings.html">Standings</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1>Fixtures</h1>
+    <p>Filter the season schedule by team or by whether the match has been played. Your choices are remembered on this device.</p>
+
+    <form class="filters card" id="fixture-filters" aria-label="Fixture filters">
+      <div class="field">
+        <label for="team-filter">Team</label>
+        <select id="team-filter" name="team-filter"></select>
+      </div>
+      <div class="field">
+        <label for="status-filter">Matches</label>
+        <select id="status-filter" name="status-filter">
+          <option value="all">All matches</option>
+          <option value="upcoming">Upcoming</option>
+          <option value="played">Played</option>
+        </select>
+      </div>
+    </form>
+
+    <p id="fixtures-count" class="summary" aria-live="polite"></p>
+    <ul class="match-list" id="fixtures-list"></ul>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Cape Town Stake League | Luckmore Ketero</p>
+    <p><a href="reference.html">Reference</a></p>
+  </footer>
+</body>
+</html>

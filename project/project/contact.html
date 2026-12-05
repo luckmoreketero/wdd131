@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cape Town Stake League | Contact</title>
+  <meta name="description" content="Contact the Cape Town Stake football league organizers with a fixture question or a result correction.">
+  <meta name="author" content="Luckmore Ketero">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script src="scripts/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="brand">
+      <img src="images/logo.svg" alt="" width="72" height="72">
+      <p class="brand-name">Cape Town Stake League</p>
+    </div>
+    <nav aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="fixtures.html">Fixtures</a></li>
+        <li><a href="standings.html">Standings</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1>Contact the league</h1>
+    <p>Have a question about a fixture, a result to correct, or want to ask about joining a team? Send the organizers a message.</p>
+
+    <form id="contact-form" class="card" action="#" method="post">
+      <div class="field">
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" autocomplete="name" required minlength="2">
+      </div>
+
+      <div class="field">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+      </div>
+
+      <div class="field">
+        <label for="team">Your team</label>
+        <select id="team" name="team" required>
+          <option value="">Choose a team</option>
+          <option>Mowbray Branch</option>
+          <option>Elsies River Branch</option>
+          <option>Claremont Branch</option>
+          <option>Mandalay Branch</option>
+          <option>Milnerton Ward</option>
+          <option>Langa Ward</option>
+          <option>Not part of a team</option>
+        </select>
+      </div>
+
+      <fieldset>
+        <legend>What is your message about?</legend>
+        <div class="choice">
+          <input type="radio" id="topic-fixture" name="topic" value="fixture question" checked>
+          <label for="topic-fixture">Fixture question</label>
+        </div>
+        <div class="choice">
+          <input type="radio" id="topic-result" name="topic" value="result correction">
+          <label for="topic-result">Result correction</label>
+        </div>
+        <div class="choice">
+          <input type="radio" id="topic-join" name="topic" value="request to join a team">
+          <label for="topic-join">Join a team</label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+      </div>
+
+      <button type="submit" class="button">Send message</button>
+      <p id="form-status" class="summary" role="status"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Cape Town Stake League | Luckmore Ketero</p>
+    <p><a href="reference.html">Reference</a></p>
+  </footer>
+</body>
+</html>

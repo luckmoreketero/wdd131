@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cape Town Stake League | Home</title>
+  <meta name="description" content="Fixtures, results and standings for the Cape Town Stake football league.">
+  <meta name="author" content="Luckmore Ketero">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script src="scripts/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="brand">
+      <img src="images/logo.svg" alt="" width="72" height="72">
+      <p class="brand-name">Cape Town Stake League</p>
+    </div>
+    <nav aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="fixtures.html">Fixtures</a></li>
+        <li><a href="standings.html">Standings</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <h1>Cape Town Stake League</h1>
+      <p>Follow every match in our community football league. Six teams from Mowbray, Elsies River, Claremont, Mandalay, Milnerton and Langa play each other home and away this season.</p>
+      <p class="league-leader" id="league-leader"></p>
+    </section>
+
+    <section class="card" aria-labelledby="favorite-heading">
+      <h2 id="favorite-heading">My team</h2>
+      <label for="favorite-team">Choose your team and we will remember it on this device</label>
+      <select id="favorite-team" name="favorite-team"></select>
+      <p id="favorite-summary" class="summary" aria-live="polite"></p>
+    </section>
+
+    <section aria-labelledby="next-heading">
+      <h2 id="next-heading">Next matches</h2>
+      <ul class="match-list" id="next-matches"></ul>
+      <p><a class="button" href="fixtures.html">See all fixtures</a></p>
+    </section>
+
+    <section aria-labelledby="results-heading">
+      <h2 id="results-heading">Latest results</h2>
+      <ul class="match-list" id="latest-results"></ul>
+      <p><a class="button" href="standings.html">View the league table</a></p>
+    </section>
+
+    <figure class="pitch-figure">
+      <img src="images/pitch.svg" alt="Illustration of a football pitch seen from above" width="800" height="450" loading="lazy">
+      <figcaption>Every match is played at the home ground of the home team.</figcaption>
+    </figure>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Cape Town Stake League | Luckmore Ketero</p>
+    <p><a href="reference.html">Reference</a></p>
+  </footer>
+</body>
+</html>
